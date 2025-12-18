@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bgGrad4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a"/>
+      <stop offset="100%" style="stop-color:#1e1b4b"/>
+    </linearGradient>
+  </defs>
+  
+  <rect width="1200" height="675" fill="url(#bgGrad4)"/>
+  
+  <!-- Title -->
+  <text x="600" y="50" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="36" font-weight="bold">Tox21 Dataset</text>
+  <text x="600" y="80" text-anchor="middle" fill="#94a3b8" font-family="Arial" font-size="16">12 Toxicity Endpoints for Chemical Safety Assessment</text>
+  
+  <!-- NR Assays Section -->
+  <g transform="translate(50, 110)">
+    <rect width="540" height="320" rx="16" fill="#1e293b" stroke="#6366f1" stroke-width="2"/>
+    <rect width="540" height="45" rx="16" fill="#6366f1"/>
+    <text x="270" y="30" text-anchor="middle" fill="#fff" font-family="Arial" font-size="16" font-weight="bold">🧬 Nuclear Receptor (NR) Assays</text>
+    
+    <!-- NR endpoints -->
+    <g transform="translate(20, 60)">
+      <rect width="240" height="55" rx="8" fill="#0f172a" stroke="#334155"/>
+      <text x="120" y="25" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="13" font-weight="bold">NR-AR</text>
+      <text x="120" y="43" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="10">Androgen Receptor</text>
+    </g>
+    <g transform="translate(280, 60)">
+      <rect width="240" height="55" rx="8" fill="#0f172a" stroke="#334155"/>
+      <text x="120" y="25" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="13" font-weight="bold">NR-AR-LBD</text>
+      <text x="120" y="43" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="10">AR Ligand Binding Domain</text>
+    </g>
+    <g transform="translate(20, 125)">
+      <rect width="240" height="55" rx="8" fill="#0f172a" stroke="#334155"/>
+      <text x="120" y="25" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="13" font-weight="bold">NR-AhR</text>
+      <text x="120" y="43" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="10">Aryl Hydrocarbon Receptor</text>
+    </g>
+    <g transform="translate(280, 125)">
+      <rect width="240" height="55" rx="8" fill="#0f172a" stroke="#334155"/>
+      <text x="120" y="25" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="13" font-weight="bold">NR-Aromatase</text>
+      <text x="120" y="43" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="10">Aromatase Enzyme</text>
+    </g>
+    <g transform="translate(20, 190)">
+      <rect width="240" height="55" rx="8" fill="#0f172a" stroke="#334155"/>
+      <text x="120" y="25" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="13" font-weight="bold">NR-ER</text>
+      <text x="120" y="43" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="10">Estrogen Receptor</text>
+    </g>
+    <g transform="translate(280, 190)">
+      <rect width="240" height="55" rx="8" fill="#0f172a" stroke="#334155"/>
+      <text x="120" y="25" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="13" font-weight="bold">NR-ER-LBD</text>
+      <text x="120" y="43" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="10">ER Ligand Binding Domain</text>
+    </g>
+    <g transform="translate(150, 255)">
+      <rect width="240" height="55" rx="8" fill="#0f172a" stroke="#334155"/>
+      <text x="120" y="25" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="13" font-weight="bold">NR-PPAR-gamma</text>
+      <text x="120" y="43" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="10">Peroxisome Proliferator</text>
+    </g>
+  </g>
+  
+  <!-- SR Assays Section -->
+  <g transform="translate(610, 110)">
+    <rect width="540" height="320" rx="16" fill="#1e293b" stroke="#10b981" stroke-width="2"/>
+    <rect width="540" height="45" rx="16" fill="#10b981"/>
+    <text x="270" y="30" text-anchor="middle" fill="#fff" font-family="Arial" font-size="16" font-weight="bold">⚡ Stress Response (SR) Assays</text>
+    
+    <!-- SR endpoints -->
+    <g transform="translate(20, 60)">
+      <rect width="240" height="55" rx="8" fill="#0f172a" stroke="#334155"/>
+      <text x="120" y="25" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="13" font-weight="bold">SR-ARE</text>
+      <text x="120" y="43" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="10">Antioxidant Response Element</text>
+    </g>
+    <g transform="translate(280, 60)">
+      <rect width="240" height="55" rx="8" fill="#0f172a" stroke="#334155"/>
+      <text x="120" y="25" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="13" font-weight="bold">SR-ATAD5</text>
+      <text x="120" y="43" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="10">Genotoxicity Marker</text>
+    </g>
+    <g transform="translate(20, 125)">
+      <rect width="240" height="55" rx="8" fill="#0f172a" stroke="#334155"/>
+      <text x="120" y="25" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="13" font-weight="bold">SR-HSE</text>
+      <text x="120" y="43" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="10">Heat Shock Element</text>
+    </g>
+    <g transform="translate(280, 125)">
+      <rect width="240" height="55" rx="8" fill="#0f172a" stroke="#334155"/>
+      <text x="120" y="25" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="13" font-weight="bold">SR-MMP</text>
+      <text x="120" y="43" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="10">Mitochondrial Membrane</text>
+    </g>
+    <g transform="translate(150, 190)">
+      <rect width="240" height="55" rx="8" fill="#0f172a" stroke="#334155"/>
+      <text x="120" y="25" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="13" font-weight="bold">SR-p53</text>
+      <text x="120" y="43" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="10">Tumor Suppressor Pathway</text>
+    </g>
+  </g>
+  
+  <!-- Dataset Statistics -->
+  <g transform="translate(50, 460)">
+    <rect width="1100" height="140" rx="16" fill="#1e293b" stroke="#334155"/>
+    <text x="550" y="35" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="18" font-weight="bold">📊 Dataset Statistics</text>
+    
+    <g transform="translate(80, 55)">
+      <rect width="180" height="65" rx="8" fill="#0f172a" stroke="#6366f1"/>
+      <text x="90" y="28" text-anchor="middle" fill="#6366f1" font-family="Arial" font-size="24" font-weight="bold">8,014</text>
+      <text x="90" y="50" text-anchor="middle" fill="#94a3b8" font-family="Arial" font-size="12">Total Molecules</text>
+    </g>
+    <g transform="translate(300, 55)">
+      <rect width="180" height="65" rx="8" fill="#0f172a" stroke="#10b981"/>
+      <text x="90" y="28" text-anchor="middle" fill="#10b981" font-family="Arial" font-size="24" font-weight="bold">7,831</text>
+      <text x="90" y="50" text-anchor="middle" fill="#94a3b8" font-family="Arial" font-size="12">Training Set (80%)</text>
+    </g>
+    <g transform="translate(520, 55)">
+      <rect width="180" height="65" rx="8" fill="#0f172a" stroke="#f59e0b"/>
+      <text x="90" y="28" text-anchor="middle" fill="#f59e0b" font-family="Arial" font-size="24" font-weight="bold">801</text>
+      <text x="90" y="50" text-anchor="middle" fill="#94a3b8" font-family="Arial" font-size="12">Validation (10%)</text>
+    </g>
+    <g transform="translate(740, 55)">
+      <rect width="180" height="65" rx="8" fill="#0f172a" stroke="#a855f7"/>
+      <text x="90" y="28" text-anchor="middle" fill="#a855f7" font-family="Arial" font-size="24" font-weight="bold">801</text>
+      <text x="90" y="50" text-anchor="middle" fill="#94a3b8" font-family="Arial" font-size="12">Test Set (10%)</text>
+    </g>
+    <g transform="translate(960, 55)">
+      <rect width="100" height="65" rx="8" fill="#0f172a" stroke="#ef4444"/>
+      <text x="50" y="28" text-anchor="middle" fill="#ef4444" font-family="Arial" font-size="24" font-weight="bold">12</text>
+      <text x="50" y="50" text-anchor="middle" fill="#94a3b8" font-family="Arial" font-size="12">Endpoints</text>
+    </g>
+  </g>
+  
+  <!-- Footer -->
+  <text x="600" y="650" text-anchor="middle" fill="#475569" font-family="Arial" font-size="12">NIH Tox21 Challenge Dataset • Binary Classification • Multi-task Learning</text>
+</svg>
+

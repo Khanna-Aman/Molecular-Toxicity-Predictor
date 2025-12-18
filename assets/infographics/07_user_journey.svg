@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bgGrad7" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a"/>
+      <stop offset="100%" style="stop-color:#1e1b4b"/>
+    </linearGradient>
+  </defs>
+  
+  <rect width="1200" height="675" fill="url(#bgGrad7)"/>
+  
+  <!-- Title -->
+  <text x="600" y="50" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="36" font-weight="bold">User Journey</text>
+  <text x="600" y="80" text-anchor="middle" fill="#94a3b8" font-family="Arial" font-size="16">From Chemical Formula to Toxicity Insights</text>
+  
+  <!-- Timeline bar -->
+  <rect x="100" y="130" width="1000" height="8" rx="4" fill="#334155"/>
+  <rect x="100" y="130" width="200" height="8" rx="4" fill="#6366f1"/>
+  <rect x="300" y="130" width="200" height="8" rx="4" fill="#10b981"/>
+  <rect x="500" y="130" width="200" height="8" rx="4" fill="#f59e0b"/>
+  <rect x="700" y="130" width="200" height="8" rx="4" fill="#a855f7"/>
+  <rect x="900" y="130" width="200" height="8" rx="4" fill="#ec4899"/>
+  
+  <!-- Step 1 -->
+  <g transform="translate(100, 160)">
+    <circle cx="100" cy="0" r="20" fill="#6366f1"/>
+    <text x="100" y="6" text-anchor="middle" fill="#fff" font-family="Arial" font-size="14" font-weight="bold">1</text>
+    <rect width="200" height="140" rx="12" fill="#1e293b" stroke="#6366f1" stroke-width="2" y="30"/>
+    <text x="100" y="60" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="13" font-weight="bold">Enter SMILES</text>
+    <text x="100" y="85" text-anchor="middle" fill="#6366f1" font-family="monospace" font-size="16">"CCO"</text>
+    <text x="100" y="110" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="10">Type or use</text>
+    <text x="100" y="125" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="10">example buttons</text>
+    <text x="100" y="155" text-anchor="middle" fill="#94a3b8" font-family="Arial" font-size="9">~2 seconds</text>
+  </g>
+  
+  <!-- Step 2 -->
+  <g transform="translate(300, 160)">
+    <circle cx="100" cy="0" r="20" fill="#10b981"/>
+    <text x="100" y="6" text-anchor="middle" fill="#fff" font-family="Arial" font-size="14" font-weight="bold">2</text>
+    <rect width="200" height="140" rx="12" fill="#1e293b" stroke="#10b981" stroke-width="2" y="30"/>
+    <text x="100" y="60" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="13" font-weight="bold">Click Predict</text>
+    <rect x="50" y="75" width="100" height="35" rx="6" fill="#10b981"/>
+    <text x="100" y="98" text-anchor="middle" fill="#fff" font-family="Arial" font-size="12" font-weight="bold">🔬 Predict</text>
+    <text x="100" y="135" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="10">Sends to backend</text>
+    <text x="100" y="155" text-anchor="middle" fill="#94a3b8" font-family="Arial" font-size="9">~1 second</text>
+  </g>
+  
+  <!-- Step 3 -->
+  <g transform="translate(500, 160)">
+    <circle cx="100" cy="0" r="20" fill="#f59e0b"/>
+    <text x="100" y="6" text-anchor="middle" fill="#fff" font-family="Arial" font-size="14" font-weight="bold">3</text>
+    <rect width="200" height="140" rx="12" fill="#1e293b" stroke="#f59e0b" stroke-width="2" y="30"/>
+    <text x="100" y="60" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="13" font-weight="bold">Processing</text>
+    <text x="100" y="85" text-anchor="middle" fill="#f59e0b" font-family="Arial" font-size="11">⚡ Graph Creation</text>
+    <text x="100" y="105" text-anchor="middle" fill="#f59e0b" font-family="Arial" font-size="11">🧠 GCN Inference</text>
+    <text x="100" y="125" text-anchor="middle" fill="#f59e0b" font-family="Arial" font-size="11">📊 12 Predictions</text>
+    <text x="100" y="155" text-anchor="middle" fill="#94a3b8" font-family="Arial" font-size="9">~9ms inference</text>
+  </g>
+  
+  <!-- Step 4 -->
+  <g transform="translate(700, 160)">
+    <circle cx="100" cy="0" r="20" fill="#a855f7"/>
+    <text x="100" y="6" text-anchor="middle" fill="#fff" font-family="Arial" font-size="14" font-weight="bold">4</text>
+    <rect width="200" height="140" rx="12" fill="#1e293b" stroke="#a855f7" stroke-width="2" y="30"/>
+    <text x="100" y="60" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="13" font-weight="bold">View Results</text>
+    <text x="100" y="85" text-anchor="middle" fill="#a855f7" font-family="Arial" font-size="11">📊 Bar Chart View</text>
+    <text x="100" y="105" text-anchor="middle" fill="#a855f7" font-family="Arial" font-size="11">▦ Grid Card View</text>
+    <text x="100" y="125" text-anchor="middle" fill="#a855f7" font-family="Arial" font-size="11">🔴🟢 Color Coding</text>
+    <text x="100" y="155" text-anchor="middle" fill="#94a3b8" font-family="Arial" font-size="9">Interactive toggle</text>
+  </g>
+  
+  <!-- Step 5 -->
+  <g transform="translate(900, 160)">
+    <circle cx="100" cy="0" r="20" fill="#ec4899"/>
+    <text x="100" y="6" text-anchor="middle" fill="#fff" font-family="Arial" font-size="14" font-weight="bold">5</text>
+    <rect width="200" height="140" rx="12" fill="#1e293b" stroke="#ec4899" stroke-width="2" y="30"/>
+    <text x="100" y="60" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="13" font-weight="bold">Interpret</text>
+    <text x="100" y="85" text-anchor="middle" fill="#10b981" font-family="Arial" font-size="11">✓ Low Risk (&lt;50%)</text>
+    <text x="100" y="105" text-anchor="middle" fill="#ef4444" font-family="Arial" font-size="11">⚠ High Risk (&gt;50%)</text>
+    <text x="100" y="125" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="10">Per endpoint</text>
+    <text x="100" y="155" text-anchor="middle" fill="#94a3b8" font-family="Arial" font-size="9">Actionable insights</text>
+  </g>
+  
+  <!-- Features Section -->
+  <g transform="translate(50, 380)">
+    <rect width="1100" height="220" rx="16" fill="#1e293b" stroke="#334155"/>
+    <text x="550" y="35" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="18" font-weight="bold">✨ Additional Features</text>
+    
+    <!-- Feature Cards -->
+    <g transform="translate(50, 60)">
+      <rect width="230" height="130" rx="10" fill="#0f172a" stroke="#6366f1"/>
+      <text x="115" y="30" text-anchor="middle" fill="#6366f1" font-family="Arial" font-size="24">▶</text>
+      <text x="115" y="60" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="13" font-weight="bold">Demo Mode</text>
+      <text x="115" y="85" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="10">Guided tour with narrator</text>
+      <text x="115" y="105" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="10">Step-by-step walkthrough</text>
+      <text x="115" y="120" text-anchor="middle" fill="#6366f1" font-family="Arial" font-size="9">Perfect for first-time users</text>
+    </g>
+    
+    <g transform="translate(310, 60)">
+      <rect width="230" height="130" rx="10" fill="#0f172a" stroke="#10b981"/>
+      <text x="115" y="30" text-anchor="middle" fill="#10b981" font-family="Arial" font-size="24">ℹ️</text>
+      <text x="115" y="60" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="13" font-weight="bold">Model Info</text>
+      <text x="115" y="85" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="10">Architecture details</text>
+      <text x="115" y="105" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="10">Performance metrics</text>
+      <text x="115" y="120" text-anchor="middle" fill="#10b981" font-family="Arial" font-size="9">Training information</text>
+    </g>
+    
+    <g transform="translate(570, 60)">
+      <rect width="230" height="130" rx="10" fill="#0f172a" stroke="#f59e0b"/>
+      <text x="115" y="30" text-anchor="middle" fill="#f59e0b" font-family="Arial" font-size="24">📜</text>
+      <text x="115" y="60" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="13" font-weight="bold">History</text>
+      <text x="115" y="85" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="10">Track past predictions</text>
+      <text x="115" y="105" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="10">Quick re-analysis</text>
+      <text x="115" y="120" text-anchor="middle" fill="#f59e0b" font-family="Arial" font-size="9">localStorage persistence</text>
+    </g>
+    
+    <g transform="translate(830, 60)">
+      <rect width="230" height="130" rx="10" fill="#0f172a" stroke="#a855f7"/>
+      <text x="115" y="30" text-anchor="middle" fill="#a855f7" font-family="Arial" font-size="24">🧪</text>
+      <text x="115" y="60" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="13" font-weight="bold">Examples</text>
+      <text x="115" y="85" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="10">Pre-loaded molecules</text>
+      <text x="115" y="105" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="10">Aspirin, Caffeine, etc.</text>
+      <text x="115" y="120" text-anchor="middle" fill="#a855f7" font-family="Arial" font-size="9">One-click testing</text>
+    </g>
+  </g>
+  
+  <!-- Footer -->
+  <text x="600" y="650" text-anchor="middle" fill="#475569" font-family="Arial" font-size="12">Total Time: ~3 seconds from input to insights • No login required • Works on any modern browser</text>
+</svg>
+

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "01_project_overview",
+    "title": "The Pocket Toxicologist",
+    "prompt": "Create a professional infographic titled \"The Pocket Toxicologist - AI-Powered Molecular Toxicity Prediction\"\n\nCONTENT:\n- Tagline: \"Predict chemical toxicity in milliseconds using Graph Neural Networks\"\n- Key Features:\n  • SMILES molecular input\n  • 12 toxicity endpoint predictions\n  • Real-time inference (~9ms)\n  • 73.5% validation accuracy\n- Visual: Molecule structure → AI Brain → Safety Report\n\nSTYLE: Modern tech infographic, dark blue/purple gradient background, clean white text, molecular structure icons, neural network visualization. 16:9 aspect ratio."
+  },
+  {
+    "id": "02_system_architecture",
+    "title": "System Architecture",
+    "prompt": "Create a professional infographic titled \"System Architecture - The Pocket Toxicologist\"\n\nCONTENT:\n- Three-tier architecture diagram:\n  1. FRONTEND (React + TypeScript)\n     - SMILES input form\n     - Interactive results display\n     - Demo mode with guided tour\n  2. BACKEND (FastAPI + Python)\n     - /predict endpoint\n     - /explain endpoint (XAI)\n     - Model inference engine\n  3. ML MODEL (PyTorch GCN)\n     - Graph Convolutional Network\n     - Trained on Tox21 dataset\n     - 12 toxicity classifiers\n\nSTYLE: Clean architecture diagram, boxes connected with arrows, tech logos, dark theme with blue/purple accents. 16:9 aspect ratio."
+  },
+  {
+    "id": "03_ml_pipeline",
+    "title": "ML Pipeline",
+    "prompt": "Create a professional infographic titled \"Machine Learning Pipeline\"\n\nCONTENT - Show the flow:\n1. INPUT: SMILES String \"CCO\" (Ethanol)\n2. PARSING: RDKit molecular parsing\n3. GRAPH: Convert to molecular graph (atoms=nodes, bonds=edges)\n4. FEATURES: Node features (atomic number, degree, charge, etc.)\n5. GCN: 3-layer Graph Convolutional Network\n6. OUTPUT: 12 toxicity probability scores\n\nInclude metrics:\n- Training: 7,831 molecules\n- Validation AUC: 73.5%\n- Inference: ~9ms\n\nSTYLE: Horizontal flow diagram, icons for each step, gradient background, modern tech aesthetic. 16:9 aspect ratio."
+  },
+  {
+    "id": "04_tox21_dataset",
+    "title": "Tox21 Dataset",
+    "prompt": "Create a professional infographic titled \"Tox21 Dataset - 12 Toxicity Endpoints\"\n\nCONTENT:\nThe 12 toxicity assays:\n1. NR-AR (Androgen Receptor)\n2. NR-AR-LBD (AR Ligand Binding)\n3. NR-AhR (Aryl Hydrocarbon Receptor)\n4. NR-Aromatase\n5. NR-ER (Estrogen Receptor)\n6. NR-ER-LBD (ER Ligand Binding)\n7. NR-PPAR-gamma\n8. SR-ARE (Antioxidant Response)\n9. SR-ATAD5 (Genotoxicity)\n10. SR-HSE (Heat Shock)\n11. SR-MMP (Mitochondrial)\n12. SR-p53 (Tumor Suppressor)\n\nDataset Stats:\n- 8,014 total molecules\n- 80/10/10 train/val/test split\n- Binary classification per endpoint\n\nSTYLE: Grid layout with icons for each endpoint, color-coded by category (NR vs SR), scientific aesthetic. 16:9 aspect ratio."
+  },
+  {
+    "id": "05_prediction_flow",
+    "title": "Prediction Flow",
+    "prompt": "Create a professional infographic titled \"How Predictions Work\"\n\nCONTENT - User journey:\n1. USER enters SMILES: \"c1ccccc1\" (Benzene)\n2. FRONTEND sends POST request to /predict\n3. BACKEND validates SMILES with RDKit\n4. MODEL converts to graph, runs GCN inference\n5. RESULTS: 12 toxicity probabilities returned\n6. DISPLAY: Color-coded cards (green=safe, red=toxic)\n\nShow example result:\n- Benzene: HIGH RISK\n- 8/12 endpoints flagged toxic\n- Latency: 8.5ms\n\nSTYLE: Vertical flow with user icon at top, server in middle, results at bottom. Dark theme, neon accents. 16:9 aspect ratio."
+  },
+  {
+    "id": "06_gcn_explained",
+    "title": "Graph Neural Networks",
+    "prompt": "Create a professional infographic titled \"How Graph Neural Networks Understand Molecules\"\n\nCONTENT:\n1. MOLECULES AS GRAPHS\n   - Atoms = Nodes\n   - Bonds = Edges\n   - Show benzene ring as graph\n\n2. MESSAGE PASSING\n   - Each node aggregates neighbor information\n   - 3 layers of convolution\n   - Learn structural patterns\n\n3. GRAPH POOLING\n   - Combine all node features\n   - Create single graph embedding\n   - 128-dimensional vector\n\n4. CLASSIFICATION\n   - Dense layers for each endpoint\n   - Sigmoid activation\n   - Probability output\n\nSTYLE: Educational diagram, molecule-to-graph transformation visual, neural network layers, scientific but accessible. 16:9 aspect ratio."
+  },
+  {
+    "id": "07_tech_stack",
+    "title": "Technology Stack",
+    "prompt": "Create a professional infographic titled \"Technology Stack\"\n\nCONTENT - Organized by layer:\n\nFRONTEND:\n- React 19\n- TypeScript\n- Vite\n- Recharts\n\nBACKEND:\n- Python 3.11\n- FastAPI\n- Uvicorn\n- Pydantic\n\nML/DATA:\n- PyTorch\n- PyTorch Geometric\n- RDKit\n- NumPy\n\nDEVOPS:\n- Git\n- VS Code\n- Pytest\n\nSTYLE: Tech logo grid, organized by category, dark background with colorful logos, modern developer aesthetic. 16:9 aspect ratio."
+  }
+]

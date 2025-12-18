@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bgGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a"/>
+      <stop offset="100%" style="stop-color:#1e1b4b"/>
+    </linearGradient>
+    <marker id="arrowPurple" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#a855f7"/>
+    </marker>
+  </defs>
+  
+  <rect width="1200" height="675" fill="url(#bgGrad3)"/>
+  
+  <!-- Title -->
+  <text x="600" y="50" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="36" font-weight="bold">Machine Learning Pipeline</text>
+  <text x="600" y="80" text-anchor="middle" fill="#94a3b8" font-family="Arial" font-size="16">From SMILES String to Toxicity Predictions</text>
+  
+  <!-- Pipeline Steps -->
+  <!-- Step 1: Input -->
+  <g transform="translate(50, 130)">
+    <rect width="160" height="180" rx="12" fill="#1e293b" stroke="#6366f1" stroke-width="2"/>
+    <circle cx="80" cy="30" r="20" fill="#6366f1"/>
+    <text x="80" y="36" text-anchor="middle" fill="#fff" font-family="Arial" font-size="16" font-weight="bold">1</text>
+    <text x="80" y="70" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="14" font-weight="bold">INPUT</text>
+    <text x="80" y="100" text-anchor="middle" fill="#6366f1" font-family="monospace" font-size="20">"CCO"</text>
+    <text x="80" y="125" text-anchor="middle" fill="#94a3b8" font-family="Arial" font-size="12">SMILES String</text>
+    <text x="80" y="155" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="11">Ethanol molecule</text>
+  </g>
+  
+  <!-- Arrow -->
+  <path d="M 220 220 L 260 220" stroke="#a855f7" stroke-width="2" marker-end="url(#arrowPurple)"/>
+  
+  <!-- Step 2: Parse -->
+  <g transform="translate(270, 130)">
+    <rect width="160" height="180" rx="12" fill="#1e293b" stroke="#10b981" stroke-width="2"/>
+    <circle cx="80" cy="30" r="20" fill="#10b981"/>
+    <text x="80" y="36" text-anchor="middle" fill="#fff" font-family="Arial" font-size="16" font-weight="bold">2</text>
+    <text x="80" y="70" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="14" font-weight="bold">PARSE</text>
+    <text x="80" y="100" text-anchor="middle" fill="#10b981" font-family="Arial" font-size="16">🧬 RDKit</text>
+    <text x="80" y="125" text-anchor="middle" fill="#94a3b8" font-family="Arial" font-size="12">Molecular Parser</text>
+    <text x="80" y="155" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="11">Validate &amp; convert</text>
+  </g>
+  
+  <path d="M 440 220 L 480 220" stroke="#a855f7" stroke-width="2" marker-end="url(#arrowPurple)"/>
+  
+  <!-- Step 3: Graph -->
+  <g transform="translate(490, 130)">
+    <rect width="160" height="180" rx="12" fill="#1e293b" stroke="#f59e0b" stroke-width="2"/>
+    <circle cx="80" cy="30" r="20" fill="#f59e0b"/>
+    <text x="80" y="36" text-anchor="middle" fill="#fff" font-family="Arial" font-size="16" font-weight="bold">3</text>
+    <text x="80" y="70" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="14" font-weight="bold">GRAPH</text>
+    <!-- Simple molecule graph -->
+    <circle cx="50" cy="110" r="8" fill="#6366f1"/>
+    <circle cx="80" cy="110" r="8" fill="#6366f1"/>
+    <circle cx="110" cy="110" r="8" fill="#ef4444"/>
+    <line x1="58" y1="110" x2="72" y2="110" stroke="#94a3b8" stroke-width="2"/>
+    <line x1="88" y1="110" x2="102" y2="110" stroke="#94a3b8" stroke-width="2"/>
+    <text x="80" y="145" text-anchor="middle" fill="#94a3b8" font-family="Arial" font-size="12">Atoms → Nodes</text>
+    <text x="80" y="165" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="11">Bonds → Edges</text>
+  </g>
+  
+  <path d="M 660 220 L 700 220" stroke="#a855f7" stroke-width="2" marker-end="url(#arrowPurple)"/>
+  
+  <!-- Step 4: Features -->
+  <g transform="translate(710, 130)">
+    <rect width="160" height="180" rx="12" fill="#1e293b" stroke="#ec4899" stroke-width="2"/>
+    <circle cx="80" cy="30" r="20" fill="#ec4899"/>
+    <text x="80" y="36" text-anchor="middle" fill="#fff" font-family="Arial" font-size="16" font-weight="bold">4</text>
+    <text x="80" y="70" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="14" font-weight="bold">FEATURES</text>
+    <text x="80" y="100" text-anchor="middle" fill="#ec4899" font-family="Arial" font-size="12">9 Node Features</text>
+    <text x="80" y="120" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="10">• Atomic number</text>
+    <text x="80" y="135" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="10">• Degree, charge</text>
+    <text x="80" y="150" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="10">• Hybridization</text>
+    <text x="80" y="165" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="10">• Aromaticity</text>
+  </g>
+  
+  <path d="M 880 220 L 920 220" stroke="#a855f7" stroke-width="2" marker-end="url(#arrowPurple)"/>
+  
+  <!-- Step 5: GCN -->
+  <g transform="translate(930, 130)">
+    <rect width="220" height="180" rx="12" fill="#1e293b" stroke="#a855f7" stroke-width="2"/>
+    <circle cx="110" cy="30" r="20" fill="#a855f7"/>
+    <text x="110" y="36" text-anchor="middle" fill="#fff" font-family="Arial" font-size="16" font-weight="bold">5</text>
+    <text x="110" y="70" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="14" font-weight="bold">GCN MODEL</text>
+    <!-- Neural network layers -->
+    <rect x="20" y="85" width="180" height="20" rx="4" fill="#6366f1" opacity="0.3"/>
+    <text x="110" y="99" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="10">GCNConv Layer 1</text>
+    <rect x="20" y="110" width="180" height="20" rx="4" fill="#6366f1" opacity="0.5"/>
+    <text x="110" y="124" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="10">GCNConv Layer 2</text>
+    <rect x="20" y="135" width="180" height="20" rx="4" fill="#6366f1" opacity="0.7"/>
+    <text x="110" y="149" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="10">GCNConv Layer 3</text>
+    <text x="110" y="175" text-anchor="middle" fill="#94a3b8" font-family="Arial" font-size="11">128 hidden units</text>
+  </g>
+  
+  <!-- Output Section -->
+  <g transform="translate(50, 380)">
+    <rect width="1100" height="200" rx="16" fill="#1e293b" stroke="#10b981" stroke-width="2"/>
+    <text x="550" y="35" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="18" font-weight="bold">📊 OUTPUT: 12 Toxicity Predictions</text>
+    
+    <!-- Prediction cards -->
+    <g transform="translate(30, 55)">
+      <rect width="80" height="50" rx="6" fill="rgba(16,185,129,0.2)" stroke="#10b981"/>
+      <text x="40" y="25" text-anchor="middle" fill="#10b981" font-family="Arial" font-size="10">NR-AR</text>
+      <text x="40" y="42" text-anchor="middle" fill="#10b981" font-family="Arial" font-size="12" font-weight="bold">12%</text>
+    </g>
+    <g transform="translate(120, 55)">
+      <rect width="80" height="50" rx="6" fill="rgba(16,185,129,0.2)" stroke="#10b981"/>
+      <text x="40" y="25" text-anchor="middle" fill="#10b981" font-family="Arial" font-size="10">NR-AhR</text>
+      <text x="40" y="42" text-anchor="middle" fill="#10b981" font-family="Arial" font-size="12" font-weight="bold">8%</text>
+    </g>
+    <g transform="translate(210, 55)">
+      <rect width="80" height="50" rx="6" fill="rgba(16,185,129,0.2)" stroke="#10b981"/>
+      <text x="40" y="25" text-anchor="middle" fill="#10b981" font-family="Arial" font-size="10">NR-ER</text>
+      <text x="40" y="42" text-anchor="middle" fill="#10b981" font-family="Arial" font-size="12" font-weight="bold">15%</text>
+    </g>
+    <g transform="translate(300, 55)">
+      <rect width="80" height="50" rx="6" fill="rgba(239,68,68,0.2)" stroke="#ef4444"/>
+      <text x="40" y="25" text-anchor="middle" fill="#ef4444" font-family="Arial" font-size="10">SR-MMP</text>
+      <text x="40" y="42" text-anchor="middle" fill="#ef4444" font-family="Arial" font-size="12" font-weight="bold">72%</text>
+    </g>
+    <text x="420" y="85" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="14">... +8 more endpoints</text>
+    
+    <!-- Metrics -->
+    <g transform="translate(550, 55)">
+      <rect width="150" height="50" rx="6" fill="#0f172a" stroke="#334155"/>
+      <text x="75" y="22" text-anchor="middle" fill="#94a3b8" font-family="Arial" font-size="10">Inference Time</text>
+      <text x="75" y="42" text-anchor="middle" fill="#10b981" font-family="Arial" font-size="16" font-weight="bold">~9ms</text>
+    </g>
+    <g transform="translate(720, 55)">
+      <rect width="150" height="50" rx="6" fill="#0f172a" stroke="#334155"/>
+      <text x="75" y="22" text-anchor="middle" fill="#94a3b8" font-family="Arial" font-size="10">Validation AUC</text>
+      <text x="75" y="42" text-anchor="middle" fill="#6366f1" font-family="Arial" font-size="16" font-weight="bold">73.5%</text>
+    </g>
+    <g transform="translate(890, 55)">
+      <rect width="150" height="50" rx="6" fill="#0f172a" stroke="#334155"/>
+      <text x="75" y="22" text-anchor="middle" fill="#94a3b8" font-family="Arial" font-size="10">Parameters</text>
+      <text x="75" y="42" text-anchor="middle" fill="#a855f7" font-family="Arial" font-size="16" font-weight="bold">79,244</text>
+    </g>
+    
+    <text x="550" y="140" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="12">Binary classification per endpoint • Sigmoid activation • Threshold: 0.5</text>
+  </g>
+  
+  <!-- Footer -->
+  <text x="600" y="640" text-anchor="middle" fill="#475569" font-family="Arial" font-size="12">End-to-End ML Pipeline • Graph Neural Networks • Real-time Toxicity Prediction</text>
+</svg>
+

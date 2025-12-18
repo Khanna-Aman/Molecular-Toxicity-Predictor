@@ -1,0 +1,21 @@
+Tox21 Dataset Summary
+==================================================
+
+Total compounds: 7823
+Valid SMILES: 7823
+Number of tasks: 12
+Train/Valid/Test: 6258/782/783
+
+Tasks:
+  NR-AR: 308/7823 pos (3.9%), imbalance 24.4:1
+  NR-AR-LBD: 237/7823 pos (3.0%), imbalance 32.0:1
+  NR-AhR: 768/7823 pos (9.8%), imbalance 9.2:1
+  NR-Aromatase: 300/7823 pos (3.8%), imbalance 25.1:1
+  NR-ER: 791/7823 pos (10.1%), imbalance 8.9:1
+  NR-ER-LBD: 349/7823 pos (4.5%), imbalance 21.4:1
+  NR-PPAR-gamma: 186/7823 pos (2.4%), imbalance 41.1:1
+  SR-ARE: 942/7823 pos (12.0%), imbalance 7.3:1
+  SR-ATAD5: 264/7823 pos (3.4%), imbalance 28.6:1
+  SR-HSE: 372/7823 pos (4.8%), imbalance 20.0:1
+  SR-MMP: 918/7823 pos (11.7%), imbalance 7.5:1
+  SR-p53: 423/7823 pos (5.4%), imbalance 17.5:1

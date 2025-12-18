@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bgGrad6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a"/>
+      <stop offset="100%" style="stop-color:#1e1b4b"/>
+    </linearGradient>
+  </defs>
+  
+  <rect width="1200" height="675" fill="url(#bgGrad6)"/>
+  
+  <!-- Title -->
+  <text x="600" y="50" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="36" font-weight="bold">Graph Convolutional Networks</text>
+  <text x="600" y="80" text-anchor="middle" fill="#94a3b8" font-family="Arial" font-size="16">How Molecules Become Predictions</text>
+  
+  <!-- Step 1: Molecule as Graph -->
+  <g transform="translate(50, 120)">
+    <rect width="350" height="230" rx="16" fill="#1e293b" stroke="#6366f1" stroke-width="2"/>
+    <rect width="350" height="45" rx="16" fill="#6366f1"/>
+    <text x="175" y="30" text-anchor="middle" fill="#fff" font-family="Arial" font-size="14" font-weight="bold">Step 1: Molecule → Graph</text>
+    
+    <!-- Molecule representation -->
+    <circle cx="100" cy="130" r="25" fill="#ef4444" stroke="#fff" stroke-width="2"/>
+    <text x="100" y="135" text-anchor="middle" fill="#fff" font-family="Arial" font-size="12" font-weight="bold">C</text>
+    <circle cx="175" cy="90" r="25" fill="#ef4444" stroke="#fff" stroke-width="2"/>
+    <text x="175" y="95" text-anchor="middle" fill="#fff" font-family="Arial" font-size="12" font-weight="bold">C</text>
+    <circle cx="250" cy="130" r="25" fill="#3b82f6" stroke="#fff" stroke-width="2"/>
+    <text x="250" y="135" text-anchor="middle" fill="#fff" font-family="Arial" font-size="12" font-weight="bold">O</text>
+    <circle cx="175" cy="170" r="25" fill="#22c55e" stroke="#fff" stroke-width="2"/>
+    <text x="175" y="175" text-anchor="middle" fill="#fff" font-family="Arial" font-size="12" font-weight="bold">N</text>
+    
+    <!-- Bonds -->
+    <line x1="125" y1="130" x2="150" y2="105" stroke="#94a3b8" stroke-width="3"/>
+    <line x1="200" y1="90" x2="225" y2="115" stroke="#94a3b8" stroke-width="3"/>
+    <line x1="175" y1="115" x2="175" y2="145" stroke="#94a3b8" stroke-width="3"/>
+    
+    <text x="175" y="215" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="11">Atoms = Nodes • Bonds = Edges</text>
+  </g>
+  
+  <!-- Step 2: Node Features -->
+  <g transform="translate(425, 120)">
+    <rect width="350" height="230" rx="16" fill="#1e293b" stroke="#10b981" stroke-width="2"/>
+    <rect width="350" height="45" rx="16" fill="#10b981"/>
+    <text x="175" y="30" text-anchor="middle" fill="#fff" font-family="Arial" font-size="14" font-weight="bold">Step 2: Extract Features</text>
+    
+    <text x="175" y="80" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="12">Each atom gets 9 features:</text>
+    
+    <g transform="translate(30, 95)">
+      <rect width="135" height="25" rx="4" fill="#0f172a"/>
+      <text x="10" y="17" fill="#10b981" font-family="Arial" font-size="10">• Atomic number</text>
+    </g>
+    <g transform="translate(185, 95)">
+      <rect width="135" height="25" rx="4" fill="#0f172a"/>
+      <text x="10" y="17" fill="#10b981" font-family="Arial" font-size="10">• Degree</text>
+    </g>
+    <g transform="translate(30, 125)">
+      <rect width="135" height="25" rx="4" fill="#0f172a"/>
+      <text x="10" y="17" fill="#10b981" font-family="Arial" font-size="10">• Formal charge</text>
+    </g>
+    <g transform="translate(185, 125)">
+      <rect width="135" height="25" rx="4" fill="#0f172a"/>
+      <text x="10" y="17" fill="#10b981" font-family="Arial" font-size="10">• Hybridization</text>
+    </g>
+    <g transform="translate(30, 155)">
+      <rect width="135" height="25" rx="4" fill="#0f172a"/>
+      <text x="10" y="17" fill="#10b981" font-family="Arial" font-size="10">• Aromaticity</text>
+    </g>
+    <g transform="translate(185, 155)">
+      <rect width="135" height="25" rx="4" fill="#0f172a"/>
+      <text x="10" y="17" fill="#10b981" font-family="Arial" font-size="10">• Num H atoms</text>
+    </g>
+    
+    <text x="175" y="215" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="11">Feature vector: [6, 3, 0, 2, 1, ...]</text>
+  </g>
+  
+  <!-- Step 3: Message Passing -->
+  <g transform="translate(800, 120)">
+    <rect width="350" height="230" rx="16" fill="#1e293b" stroke="#a855f7" stroke-width="2"/>
+    <rect width="350" height="45" rx="16" fill="#a855f7"/>
+    <text x="175" y="30" text-anchor="middle" fill="#fff" font-family="Arial" font-size="14" font-weight="bold">Step 3: Message Passing</text>
+    
+    <!-- Neural network visualization -->
+    <circle cx="80" cy="100" r="15" fill="#6366f1"/>
+    <circle cx="80" cy="150" r="15" fill="#6366f1"/>
+    <circle cx="80" cy="200" r="15" fill="#6366f1"/>
+    
+    <circle cx="175" cy="125" r="18" fill="#a855f7"/>
+    <circle cx="175" cy="175" r="18" fill="#a855f7"/>
+    
+    <circle cx="270" cy="150" r="20" fill="#10b981"/>
+    
+    <!-- Connections -->
+    <line x1="95" y1="100" x2="157" y2="125" stroke="#64748b" stroke-width="1"/>
+    <line x1="95" y1="150" x2="157" y2="125" stroke="#64748b" stroke-width="1"/>
+    <line x1="95" y1="150" x2="157" y2="175" stroke="#64748b" stroke-width="1"/>
+    <line x1="95" y1="200" x2="157" y2="175" stroke="#64748b" stroke-width="1"/>
+    <line x1="193" y1="125" x2="250" y2="150" stroke="#64748b" stroke-width="1"/>
+    <line x1="193" y1="175" x2="250" y2="150" stroke="#64748b" stroke-width="1"/>
+    
+    <text x="80" y="240" fill="#6366f1" font-family="Arial" font-size="10">Layer 1</text>
+    <text x="175" y="240" fill="#a855f7" font-family="Arial" font-size="10">Layer 2</text>
+    <text x="270" y="240" fill="#10b981" font-family="Arial" font-size="10">Layer 3</text>
+    
+    <text x="175" y="215" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="11">Aggregate neighbor information</text>
+  </g>
+  
+  <!-- Bottom Section: Output -->
+  <g transform="translate(50, 380)">
+    <rect width="1100" height="220" rx="16" fill="#1e293b" stroke="#f59e0b" stroke-width="2"/>
+    <rect width="1100" height="45" rx="16" fill="#f59e0b"/>
+    <text x="550" y="30" text-anchor="middle" fill="#fff" font-family="Arial" font-size="14" font-weight="bold">Step 4: Global Pooling → Prediction</text>
+    
+    <!-- Flow diagram -->
+    <g transform="translate(50, 70)">
+      <rect width="200" height="60" rx="8" fill="#0f172a" stroke="#334155"/>
+      <text x="100" y="30" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="12" font-weight="bold">Graph Embedding</text>
+      <text x="100" y="48" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="10">128-dim vector</text>
+    </g>
+    
+    <path d="M 260 100 L 310 100" stroke="#f59e0b" stroke-width="2" fill="none"/>
+    <polygon points="310,95 320,100 310,105" fill="#f59e0b"/>
+    
+    <g transform="translate(330, 70)">
+      <rect width="200" height="60" rx="8" fill="#0f172a" stroke="#334155"/>
+      <text x="100" y="30" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="12" font-weight="bold">Fully Connected</text>
+      <text x="100" y="48" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="10">128 → 64 → 12</text>
+    </g>
+    
+    <path d="M 540 100 L 590 100" stroke="#f59e0b" stroke-width="2" fill="none"/>
+    <polygon points="590,95 600,100 590,105" fill="#f59e0b"/>
+    
+    <g transform="translate(610, 70)">
+      <rect width="200" height="60" rx="8" fill="#0f172a" stroke="#334155"/>
+      <text x="100" y="30" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="12" font-weight="bold">Sigmoid</text>
+      <text x="100" y="48" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="10">σ(x) → [0, 1]</text>
+    </g>
+    
+    <path d="M 820 100 L 870 100" stroke="#f59e0b" stroke-width="2" fill="none"/>
+    <polygon points="870,95 880,100 870,105" fill="#f59e0b"/>
+    
+    <g transform="translate(890, 70)">
+      <rect width="160" height="60" rx="8" fill="rgba(16,185,129,0.2)" stroke="#10b981"/>
+      <text x="80" y="25" text-anchor="middle" fill="#10b981" font-family="Arial" font-size="11" font-weight="bold">12 Predictions</text>
+      <text x="80" y="45" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="10">0.12, 0.87, 0.03...</text>
+    </g>
+    
+    <text x="550" y="170" text-anchor="middle" fill="#94a3b8" font-family="Arial" font-size="12">Global Mean Pooling aggregates all node features into a single graph-level representation</text>
+  </g>
+  
+  <!-- Footer -->
+  <text x="600" y="650" text-anchor="middle" fill="#475569" font-family="Arial" font-size="12">GCNConv • ReLU Activation • Dropout 0.3 • Multi-task Binary Classification</text>
+</svg>
+

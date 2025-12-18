@@ -1,0 +1,92 @@
+# Environment and Secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+pocket-toxicologist-venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+*.log
+*.tmp
+*.temp
+.cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.bak
+
+# Model files (large binaries)
+*.pt
+*.pth
+*.onnx
+*.h5
+*.pkl
+data/models/*.pt
+
+# Large data files
+data/raw/*.csv
+data/processed/*.csv
+!data/raw/*_sample.csv
+!data/raw/tox21_tasks.txt
+
+# Graph data
+data/processed/graphs/
+
+# Backups and consultations (personal/session-specific)
+backups/
+llm_consultations/
+prompts/consultations/
+
+# Session-specific files
+SESSION_RESUME.md
+TASK_LIST.md
+

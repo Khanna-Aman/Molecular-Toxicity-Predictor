@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bgGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a"/>
+      <stop offset="100%" style="stop-color:#1e1b4b"/>
+    </linearGradient>
+  </defs>
+  
+  <rect width="1200" height="675" fill="url(#bgGrad2)"/>
+  
+  <!-- Title -->
+  <text x="600" y="50" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="36" font-weight="bold">System Architecture</text>
+  <text x="600" y="80" text-anchor="middle" fill="#94a3b8" font-family="Arial" font-size="16">Three-Tier Application Design</text>
+  
+  <!-- Frontend Box -->
+  <g transform="translate(50, 120)">
+    <rect width="340" height="480" rx="16" fill="#1e293b" stroke="#6366f1" stroke-width="2"/>
+    <rect width="340" height="50" rx="16" fill="#6366f1"/>
+    <text x="170" y="32" text-anchor="middle" fill="#fff" font-family="Arial" font-size="18" font-weight="bold">🖥️ FRONTEND</text>
+    <text x="170" y="80" text-anchor="middle" fill="#94a3b8" font-family="Arial" font-size="14">React 19 + TypeScript</text>
+    
+    <rect x="20" y="100" width="300" height="60" rx="8" fill="#0f172a" stroke="#334155"/>
+    <text x="170" y="125" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="14" font-weight="bold">SMILES Input Form</text>
+    <text x="170" y="145" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="11">Molecular structure input</text>
+    
+    <rect x="20" y="175" width="300" height="60" rx="8" fill="#0f172a" stroke="#334155"/>
+    <text x="170" y="200" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="14" font-weight="bold">Results Display</text>
+    <text x="170" y="220" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="11">Chart + Grid views</text>
+    
+    <rect x="20" y="250" width="300" height="60" rx="8" fill="#0f172a" stroke="#334155"/>
+    <text x="170" y="275" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="14" font-weight="bold">Demo Mode</text>
+    <text x="170" y="295" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="11">Guided tour with narrator</text>
+    
+    <rect x="20" y="325" width="300" height="60" rx="8" fill="#0f172a" stroke="#334155"/>
+    <text x="170" y="350" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="14" font-weight="bold">Model Info Panel</text>
+    <text x="170" y="370" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="11">Architecture &amp; metrics</text>
+    
+    <text x="170" y="420" text-anchor="middle" fill="#6366f1" font-family="Arial" font-size="12">Vite • Recharts • CSS3</text>
+    <text x="170" y="450" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="11">Port: 3020</text>
+  </g>
+  
+  <!-- Backend Box -->
+  <g transform="translate(430, 120)">
+    <rect width="340" height="480" rx="16" fill="#1e293b" stroke="#10b981" stroke-width="2"/>
+    <rect width="340" height="50" rx="16" fill="#10b981"/>
+    <text x="170" y="32" text-anchor="middle" fill="#fff" font-family="Arial" font-size="18" font-weight="bold">⚡ BACKEND</text>
+    <text x="170" y="80" text-anchor="middle" fill="#94a3b8" font-family="Arial" font-size="14">FastAPI + Python 3.11</text>
+    
+    <rect x="20" y="100" width="300" height="60" rx="8" fill="#0f172a" stroke="#334155"/>
+    <text x="170" y="125" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="14" font-weight="bold">POST /predict</text>
+    <text x="170" y="145" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="11">Main prediction endpoint</text>
+    
+    <rect x="20" y="175" width="300" height="60" rx="8" fill="#0f172a" stroke="#334155"/>
+    <text x="170" y="200" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="14" font-weight="bold">POST /explain</text>
+    <text x="170" y="220" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="11">XAI explanations</text>
+    
+    <rect x="20" y="250" width="300" height="60" rx="8" fill="#0f172a" stroke="#334155"/>
+    <text x="170" y="275" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="14" font-weight="bold">SMILES Validation</text>
+    <text x="170" y="295" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="11">RDKit molecular parsing</text>
+    
+    <rect x="20" y="325" width="300" height="60" rx="8" fill="#0f172a" stroke="#334155"/>
+    <text x="170" y="350" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="14" font-weight="bold">Model Inference</text>
+    <text x="170" y="370" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="11">PyTorch GCN execution</text>
+    
+    <text x="170" y="420" text-anchor="middle" fill="#10b981" font-family="Arial" font-size="12">Uvicorn • Pydantic • CORS</text>
+    <text x="170" y="450" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="11">Port: 8020</text>
+  </g>
+  
+  <!-- ML Model Box -->
+  <g transform="translate(810, 120)">
+    <rect width="340" height="480" rx="16" fill="#1e293b" stroke="#a855f7" stroke-width="2"/>
+    <rect width="340" height="50" rx="16" fill="#a855f7"/>
+    <text x="170" y="32" text-anchor="middle" fill="#fff" font-family="Arial" font-size="18" font-weight="bold">🧠 ML MODEL</text>
+    <text x="170" y="80" text-anchor="middle" fill="#94a3b8" font-family="Arial" font-size="14">PyTorch + PyG</text>
+    
+    <rect x="20" y="100" width="300" height="60" rx="8" fill="#0f172a" stroke="#334155"/>
+    <text x="170" y="125" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="14" font-weight="bold">Graph Convolutional Network</text>
+    <text x="170" y="145" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="11">3 GCN layers, 128 hidden</text>
+    
+    <rect x="20" y="175" width="300" height="60" rx="8" fill="#0f172a" stroke="#334155"/>
+    <text x="170" y="200" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="14" font-weight="bold">Tox21 Dataset</text>
+    <text x="170" y="220" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="11">7,831 training molecules</text>
+    
+    <rect x="20" y="250" width="300" height="60" rx="8" fill="#0f172a" stroke="#334155"/>
+    <text x="170" y="275" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="14" font-weight="bold">12 Classifiers</text>
+    <text x="170" y="295" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="11">One per toxicity endpoint</text>
+    
+    <rect x="20" y="325" width="300" height="60" rx="8" fill="#0f172a" stroke="#334155"/>
+    <text x="170" y="350" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="14" font-weight="bold">79,244 Parameters</text>
+    <text x="170" y="370" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="11">Lightweight model</text>
+    
+    <text x="170" y="420" text-anchor="middle" fill="#a855f7" font-family="Arial" font-size="12">73.5% Val AUC • ~9ms</text>
+    <text x="170" y="450" text-anchor="middle" fill="#64748b" font-family="Arial" font-size="11">best_model.pt</text>
+  </g>
+  
+  <!-- Arrows -->
+  <path d="M 395 360 L 425 360" stroke="#6366f1" stroke-width="3" fill="none" marker-end="url(#arrowBlue)"/>
+  <path d="M 775 360 L 805 360" stroke="#10b981" stroke-width="3" fill="none"/>
+  
+  <!-- Footer -->
+  <text x="600" y="640" text-anchor="middle" fill="#475569" font-family="Arial" font-size="12">Microservices Architecture • RESTful API • Real-time Inference</text>
+</svg>
+

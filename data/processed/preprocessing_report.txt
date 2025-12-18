@@ -1,0 +1,11 @@
+Tox21 Preprocessing Report
+==================================================
+
+Original compounds: 7823
+Valid after processing: 7609
+Invalid/removed: 5
+Duplicates removed: 209
+
+Status breakdown:
+  success: 7818
+  canonicalization_failed: 5
